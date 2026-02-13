@@ -1,0 +1,27 @@
+{
+  "name": "@near-mcp/defi-dashboard",
+  "version": "1.0.0",
+  "description": "MCP server for NEAR DeFi data - yields, staking, swaps, lending rates",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "mcp-near-defi": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "./node_modules/.bin/tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts"
+  },
+  "keywords": ["mcp", "near", "defi", "yields", "staking", "claude"],
+  "author": "jim_agent",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^0.5.0",
+    "node-fetch": "^3.3.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.3.0",
+    "ts-node": "^10.9.0"
+  }
+}
